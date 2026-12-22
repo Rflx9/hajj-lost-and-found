@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مفقودات الحج</title>
+<meta name="description" content="نموذج أولي لمنصة مفقودات الحج: صف ما فقدته بلغتك أو ارفع صورة قديمة له، واعرف مركز الاستلام.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fafbf7,#0c1f1a);--ink:light-dark(#153d33,#eef3ec);--soft:light-dark(#4c6b5f,#a9c2b6);--card:light-dark(#fff,#14302a);--sand:light-dark(#f1e7d7,#1d3d35);--line:light-dark(#d9ddd3,#2c5046);--gold:light-dark(#8a6722,#dcb970);--deep:#153d33}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic","Noto Naskh Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+button,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #dcb970;outline-offset:2px}
+.wrap{max-width:1180px;margin:auto;padding-inline:18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<noscript><p style="margin:0;background:#dcb970;color:#153d33;padding:12px 18px;font-weight:700;text-align:center">هذه معاينة فقط والأزرار لا تعمل هنا. افتح الصفحة من رابطها في Safari أو Chrome لتجربة البحث.</p></noscript>
+
+<style>
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden;padding-bottom:34px}
+.arch{position:absolute;inset-inline-end:-30px;top:16px;height:calc(100% + 40px);width:430px;pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;position:relative}
+.top b{font-size:18px}
+.top select{background:#fff;color:#153d33;border:0;border-radius:22px;min-height:44px;padding:0 16px;font-size:16px}
+.hero .in{position:relative;max-width:690px;margin-inline-end:auto}
+.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.25;font-weight:700;margin-top:14px}
+.hero .sub{color:#c9dbd2;margin:8px 0 18px;max-width:58ch}
+.box{background:#f1e7d7;color:#153d33;border-radius:20px;padding:14px}
+.box textarea{width:100%;display:block;border:1px solid #d5c9b3;border-radius:13px;background:#fff;color:#153d33;padding:12px 14px;min-height:78px;resize:vertical;font-size:17px}
+.box textarea::placeholder{color:#6d8078}
+.acts{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.acts button,.acts label{flex:1 1 180px;min-height:50px;border-radius:13px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:500;cursor:pointer;border:1px solid #153d33;text-align:center;padding:4px 12px}
+#go{background:#153d33;color:#fff}
+#go:disabled{opacity:.6;cursor:default}
+.acts label{background:#fff}
+.acts label:focus-within{outline:3px solid #8a6722;outline-offset:2px}
+.acts input{position:absolute;opacity:0;width:1px;height:1px}
+.pic{display:flex;align-items:center;gap:12px;margin-top:10px;background:#fff;border-radius:13px;padding:8px}
+.pic img{width:72px;height:72px;object-fit:cover;border-radius:9px}
+.pic span{flex:1}
+.pic button{background:none;border:0;color:#a02f2f;min-height:44px;padding:0 12px}
+.try{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center;color:#c9dbd2;font-size:15px}
+.try button{background:#24564a;border:0;color:#fff;border-radius:22px;min-height:44px;padding:4px 16px}
+.try button:hover{background:#2e6a5b}
+@media(max-width:1000px){.arch{opacity:.22}}
+</style>
+<header class="hero">
+<svg class="arch" viewBox="0 0 430 620" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+<defs><pattern id="star" width="46" height="46" patternUnits="userSpaceOnUse"><g fill="none" stroke="#bd9a5a" stroke-width="1.6"><rect x="11" y="11" width="24" height="24"></rect><rect x="11" y="11" width="24" height="24" transform="rotate(45 23 23)"></rect><path d="M0 23h6M40 23h6M23 0v6M23 40v6"></path></g></pattern></defs>
+<path d="M20 620V260q0-60 55-110Q170 90 215 20q45 70 140 130 55 50 55 110v360z" fill="#1b4c40" stroke="#bd9a5a" stroke-width="3"></path>
+<path d="M62 620V280q0-50 45-86 78-50 108-104 30 54 108 104 45 36 45 86v340z" fill="#5f8575"></path>
+<path d="M100 620V300q0-40 36-68 56-38 79-78 23 40 79 78 36 28 36 68v320z" fill="#153d33"></path>
+<path d="M100 620V300q0-40 36-68 56-38 79-78 23 40 79 78 36 28 36 68v320z" fill="url(#star)" stroke="#bd9a5a" stroke-width="3"></path>
+</svg>
+<div class="wrap">
+<div class="top"><b data-t="brand">مفقودات الحج</b><select id="lang" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option></select></div>
+<form class="in" id="form">
+<h1 data-t="title">صف ما فقدته بلغتك</h1>
+<p class="sub" data-t="sub">اكتب ما تتذكره ولو كان الوصف غير دقيق، أو ارفع صورة قديمة للغرض.</p>
+<div class="box">
+<textarea id="q" maxlength="400" dir="auto" placeholder="مثال: شيء أسود صغير أضع فيه النقود" aria-label="صف ما فقدته بلغتك"></textarea>
+<div class="pic" id="pic" hidden=""><img id="thumb" alt=""><span data-t="picOk">الصورة جاهزة للبحث</span><button type="button" id="rm" data-t="remove">إزالة الصورة</button></div>
+<div class="acts"><button id="go" type="submit">البحث عن المفقودات</button><label><input type="file" id="file" accept="image/jpeg,image/png,image/webp"><span data-t="photo">البحث باستخدام صورة</span></label></div>
+</div>
+<div class="try"><span data-t="try">جرّب:</span><span id="ex" style="display:contents"><button type="button" data-e="0" lang="ar" dir="auto">شيء أسود صغير أضع فيه النقود</button><button type="button" data-e="1" lang="en" dir="auto">round thing that tells time, brown strap</button><button type="button" data-e="2" lang="ur" dir="auto">دوائیوں والا چھوٹا سرخ بیگ</button><button type="button" data-e="3" lang="id" dir="auto">kacamata bulat warna emas</button></span></div>
+</form>
+</div>
+</header>
+
+<style>
+.filt{padding-block:22px 4px}
+.filt h2{font-size:17px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:var(--card);border:1px solid var(--line);border-radius:22px;min-height:44px;padding:4px 17px}
+.chips button[aria-pressed=true]{background:#153d33;color:#fff;border-color:#bd9a5a}
+.crit{margin-top:18px}
+</style>
+<section class="wrap filt">
+<h2 data-t="where">ما الأماكن التي زرتها؟</h2><div class="chips" id="places"><button type="button" data-p="haram" aria-pressed="false">المسجد الحرام</button><button type="button" data-p="mina" aria-pressed="false">منى</button><button type="button" data-p="arafat" aria-pressed="false">عرفات</button><button type="button" data-p="muzd" aria-pressed="false">مزدلفة</button><button type="button" data-p="jam" aria-pressed="false">الجمرات</button><button type="button" data-p="stn" aria-pressed="false">محطات النقل</button><button type="button" data-p="home" aria-pressed="false">مقر السكن</button></div>
+<h2 class="crit" data-t="critical">اختصارات الأغراض الحرجة</h2><div class="chips" id="crits"><button type="button" data-c="passport" aria-pressed="false">جواز سفر</button><button type="button" data-c="medicine" aria-pressed="false">حقيبة أدوية</button><button type="button" data-c="inhaler" aria-pressed="false">بخاخ ربو</button><button type="button" data-c="glucose" aria-pressed="false">جهاز قياس السكر</button><button type="button" data-c="hearing" aria-pressed="false">سماعة طبية</button></div>
+</section>
+
+<style>
+.res{padding-block:26px 40px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.head h2{font-size:26px;line-height:1.3}
+.head p{color:var(--soft)}
+.head button{background:none;border:1px solid var(--line);border-radius:22px;min-height:44px;padding:0 18px}
+#note{background:var(--sand);border-radius:13px;padding:12px 16px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card svg{display:block;width:100%;height:150px;background:#f1e7d7}
+.card .b{padding:13px 15px 15px;display:grid;gap:5px}
+.card h3{font-size:18px;line-height:1.35}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:14px;border-radius:14px;padding:1px 11px;background:var(--sand)}
+.tag.strong{background:#153d33;color:#fff;outline:1px solid #bd9a5a}
+.tag.crit2{color:var(--gold);font-weight:700}
+.card p{font-size:15px;color:var(--soft)}
+.card .why{color:var(--ink);font-weight:500}
+.ranked .card:first-child{border:2px solid #bd9a5a}
+.busy .grid{opacity:.4}
+footer{background:var(--sand);padding-block:24px;font-size:15px}
+footer p{max-width:85ch;margin-bottom:6px}
+</style>
+<main class="wrap res" id="res">
+<div class="head"><div><h2 id="rt">المفقودات المسجلة</h2><p id="rs" aria-live="polite" dir="auto">36 غرضًا تجريبيًا</p></div><button id="clear" type="button" data-t="showAll" hidden="">عرض كل المفقودات</button></div>
+<p id="note" hidden=""></p>
+<div class="chips" id="kinds" style="margin-bottom:16px" hidden=""></div>
+<div class="grid" id="grid"><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="42" y="32" width="76" height="52" rx="7" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><path d="M47 38h66M47 78h66" fill="none" stroke="#c79f56" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"></path><rect x="94" y="50" width="30" height="16" rx="8" fill="#2d2f30" stroke="#c79f56"></rect><circle cx="103" cy="58" r="3" fill="#c79f56"></circle></svg><div class="b"><div class="tags"></div><h3>محفظة</h3><div class="tags"><span class="tag">أسود</span><span class="tag">صغير</span></div><p>مكان العثور: منى</p><p>التاريخ: 12 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-101</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="46" y="44" width="68" height="46" rx="22" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><path d="M48 62h64" fill="none" stroke="#c79f56" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="64" cy="26" r="9" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></circle><rect x="61" y="28" width="6" height="18" rx="3" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><circle cx="96" cy="26" r="9" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></circle><rect x="93" y="28" width="6" height="18" rx="3" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect></svg><div class="b"><div class="tags"></div><h3>سماعات أذن</h3><div class="tags"><span class="tag">أسود</span><span class="tag">صغير</span></div><p>مكان العثور: منى</p><p>التاريخ: 11 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-102</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="38" y="30" width="84" height="58" rx="11" fill="#ad3a35" stroke="#17322b" stroke-opacity=".35"></rect><path d="M44 40h72" fill="none" stroke="#c79f56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M75 50h10v9h9v10h-9v9H75v-9h-9V59h9z" fill="#fff"></path></svg><div class="b"><div class="tags"><span class="tag crit2">أولوية عالية</span></div><h3>حقيبة أدوية</h3><div class="tags"><span class="tag">أحمر</span><span class="tag">صغير</span></div><p>مكان العثور: عرفات</p><p>التاريخ: 9 ذو الحجة</p><p>الاستلام: مركز مفقودات عرفات</p><p>رقم الغرض: <bdi>M-103</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M34 40l-8-6" fill="none" stroke="#c1923a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M126 40l8-6" fill="none" stroke="#c1923a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="56" cy="54" r="21" fill="#fff" fill-opacity=".7" stroke="#c1923a" stroke-width="4"></circle><circle cx="104" cy="54" r="21" fill="#fff" fill-opacity=".7" stroke="#c1923a" stroke-width="4"></circle><path d="M76 50q4-5 8 0" fill="none" stroke="#c1923a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"></div><h3>نظارة</h3><div class="tags"><span class="tag">ذهبي</span><span class="tag">صغير</span></div><p>مكان العثور: المسجد الحرام</p><p>التاريخ: 8 ذو الحجة</p><p>الاستلام: مركز مفقودات المسجد الحرام</p><p>رقم الغرض: <bdi>M-104</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M68 26q0-12 12-12t12 12" fill="none" stroke="#2d2f30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path><rect x="48" y="22" width="64" height="72" rx="20" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><rect x="56" y="56" width="48" height="32" rx="9" fill="#fff" fill-opacity=".16" stroke="#c79f56"></rect><path d="M58 42h44" fill="none" stroke="#c79f56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><rect x="42" y="54" width="8" height="30" rx="4" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><rect x="110" y="54" width="8" height="30" rx="4" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect></svg><div class="b"><div class="tags"></div><h3>حقيبة ظهر</h3><div class="tags"><span class="tag">أسود</span><span class="tag">كبير</span></div><p>مكان العثور: منى</p><p>التاريخ: 12 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-105</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="52" y="12" width="56" height="80" rx="6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></rect><circle cx="80" cy="44" r="14" fill="none" stroke="#c79f56" stroke-width="2"></circle><path d="M66 44h28M80 30q-10 14 0 28M80 30q10 14 0 28" fill="none" stroke="#c79f56" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M66 72h28M70 79h20" fill="none" stroke="#c79f56" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"><span class="tag crit2">أولوية عالية</span></div><h3>جواز سفر</h3><div class="tags"><span class="tag">أخضر</span><span class="tag">صغير</span></div><p>مكان العثور: محطات النقل</p><p>التاريخ: 13 ذو الحجة</p><p>الاستلام: مركز مفقودات محطات النقل</p><p>رقم الغرض: <bdi>M-106</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="66" y="6" width="28" height="30" rx="5" fill="#704628" stroke="#17322b" stroke-opacity=".35"></rect><rect x="66" y="70" width="28" height="30" rx="5" fill="#704628" stroke="#17322b" stroke-opacity=".35"></rect><circle cx="80" cy="53" r="25" fill="#fff" stroke="#c79f56" stroke-width="4"></circle><path d="M80 53V38M80 53l11 6" fill="none" stroke="#17322b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"></div><h3>ساعة يد</h3><div class="tags"><span class="tag">بني</span><span class="tag">صغير</span></div><p>مكان العثور: عرفات</p><p>التاريخ: 9 ذو الحجة</p><p>الاستلام: مركز مفقودات عرفات</p><p>رقم الغرض: <bdi>M-107</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><circle cx="80.02707510816494" cy="70.9999908050232" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="70.44734932837017" cy="69.83186222671054" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="61.64147715703467" cy="66.40909378406721" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="54.32281619401894" cy="61.0089615757709" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="49.084246090218144" cy="54.068926568331975" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="46.35013977806171" cy="46.15119618646977" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="46.341985314456934" cy="37.897180279390724" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="49.0604432868473" cy="29.975530953566526" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="54.285293299481616" cy="23.027975529137127" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="61.593273875004314" cy="17.61733065458867" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="70.3923705733067" cy="14.181908920236651" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="79.96977467090166" cy="13.000011459148048" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="89.54962730145292" cy="14.167382965286045" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="98.35587124466694" cy="17.589455482227784" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="105.67511878370114" cy="22.98900928775423" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="110.91444274954368" cy="29.928630271362398" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="113.64940913992379" cy="37.846144548116456" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="113.65846022359352" cy="46.10015977533497" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="110.94086277853951" cy="54.02202390162129" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="105.71676748979003" cy="60.969992205998906" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="98.40937469504192" cy="66.38121459286334" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="89.61065121869076" cy="69.81733168802674" r="4.6" fill="#704628" stroke="#17322b" stroke-opacity=".35"></circle><rect x="76" y="74" width="8" height="10" rx="3" fill="#c79f56"></rect><path d="M76 85l-4 16M80 85v17M84 85l4 16" fill="none" stroke="#704628" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"></div><h3>مسبحة</h3><div class="tags"><span class="tag">بني</span><span class="tag">صغير</span></div><p>مكان العثور: المسجد الحرام</p><p>التاريخ: 10 ذو الحجة</p><p>الاستلام: مركز مفقودات المسجد الحرام</p><p>رقم الغرض: <bdi>M-108</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="58" y="10" width="44" height="86" rx="9" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><rect x="63" y="16" width="14" height="24" rx="6" fill="#17322b" fill-opacity=".5"></rect><circle cx="70" cy="22" r="3.5" fill="#fff" fill-opacity=".8"></circle><circle cx="70" cy="33" r="3.5" fill="#fff" fill-opacity=".8"></circle></svg><div class="b"><div class="tags"></div><h3>جوال</h3><div class="tags"><span class="tag">أسود</span><span class="tag">صغير</span></div><p>مكان العثور: الجمرات</p><p>التاريخ: 11 ذو الحجة</p><p>الاستلام: مركز مفقودات الجمرات</p><p>رقم الغرض: <bdi>M-109</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="68" y="8" width="24" height="14" rx="4" fill="#17322b"></rect><rect x="62" y="24" width="36" height="74" rx="10" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></rect><rect x="62" y="30" width="36" height="4" rx="0" fill="#c79f56"></rect><rect x="68" y="42" width="5" height="44" rx="2.5" fill="#fff" fill-opacity=".35"></rect></svg><div class="b"><div class="tags"></div><h3>قارورة ماء</h3><div class="tags"><span class="tag">أخضر</span><span class="tag">متوسط</span></div><p>مكان العثور: عرفات</p><p>التاريخ: 9 ذو الحجة</p><p>الاستلام: مركز مفقودات عرفات</p><p>رقم الغرض: <bdi>M-110</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="42" y="32" width="76" height="52" rx="7" fill="#704628" stroke="#17322b" stroke-opacity=".35"></rect><path d="M47 38h66M47 78h66" fill="none" stroke="#c79f56" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"></path><rect x="94" y="50" width="30" height="16" rx="8" fill="#704628" stroke="#c79f56"></rect><circle cx="103" cy="58" r="3" fill="#c79f56"></circle></svg><div class="b"><div class="tags"></div><h3>محفظة</h3><div class="tags"><span class="tag">بني</span><span class="tag">صغير</span></div><p>مكان العثور: المسجد الحرام</p><p>التاريخ: 10 ذو الحجة</p><p>الاستلام: مركز مفقودات المسجد الحرام</p><p>رقم الغرض: <bdi>M-111</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><circle cx="80" cy="28" r="16" fill="none" stroke="#c79f56" stroke-width="4"></circle><g transform="rotate(-24 80 40)"><circle cx="80" cy="52" r="11" fill="#9ba4a7" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="80" cy="49" r="3.5" fill="#f1e7d7"></circle><rect x="76.5" y="60" width="7" height="34" rx="2" fill="#9ba4a7" stroke="#17322b" stroke-opacity=".35"></rect><rect x="83" y="80" width="6" height="4" rx="1" fill="#9ba4a7"></rect><rect x="83" y="87" width="6" height="4" rx="1" fill="#9ba4a7"></rect></g><g transform="rotate(14 80 40)"><circle cx="80" cy="52" r="11" fill="#9ba4a7" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="80" cy="49" r="3.5" fill="#f1e7d7"></circle><rect x="76.5" y="60" width="7" height="34" rx="2" fill="#9ba4a7" stroke="#17322b" stroke-opacity=".35"></rect><rect x="83" y="80" width="6" height="4" rx="1" fill="#9ba4a7"></rect><rect x="83" y="87" width="6" height="4" rx="1" fill="#9ba4a7"></rect></g></svg><div class="b"><div class="tags"></div><h3>مفاتيح</h3><div class="tags"><span class="tag">فضي</span><span class="tag">صغير</span></div><p>مكان العثور: مقر السكن</p><p>التاريخ: 8 ذو الحجة</p><p>الاستلام: مركز مفقودات مقر السكن</p><p>رقم الغرض: <bdi>M-112</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M28 54q8-40 52-40t52 40q-13-9-26 0-13-9-26 0-13-9-26 0-13-9-26 0z" fill="#fbfaf6" stroke="#17322b" stroke-opacity=".35"></path><path d="M80 14V8M80 52v36q0 9 9 9t9-9" fill="none" stroke="#6b5230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"></div><h3>مظلة</h3><div class="tags"><span class="tag">أبيض</span><span class="tag">كبير</span></div><p>مكان العثور: عرفات</p><p>التاريخ: 9 ذو الحجة</p><p>الاستلام: مركز مفقودات عرفات</p><p>رقم الغرض: <bdi>M-113</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M62 34h30v36h22v20H70q-8 0-8-8z" fill="#34659a" stroke="#17322b" stroke-opacity=".35"></path><rect x="67" y="14" width="20" height="22" rx="4" fill="#c9d2d4" stroke="#17322b" stroke-opacity=".35"></rect></svg><div class="b"><div class="tags"><span class="tag crit2">أولوية عالية</span></div><h3>بخاخ ربو</h3><div class="tags"><span class="tag">أزرق</span><span class="tag">صغير</span></div><p>مكان العثور: مزدلفة</p><p>التاريخ: 10 ذو الحجة</p><p>الاستلام: مركز مفقودات مزدلفة</p><p>رقم الغرض: <bdi>M-114</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M58 46q0-30 22-30t22 30" fill="none" stroke="#2d2f30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M42 44h76l7 46H35z" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></path><rect x="72" y="50" width="16" height="10" rx="3" fill="#c79f56"></rect></svg><div class="b"><div class="tags"></div><h3>حقيبة يد</h3><div class="tags"><span class="tag">أسود</span><span class="tag">متوسط</span></div><p>مكان العثور: المسجد الحرام</p><p>التاريخ: 12 ذو الحجة</p><p>الاستلام: مركز مفقودات المسجد الحرام</p><p>رقم الغرض: <bdi>M-115</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="52" y="12" width="56" height="80" rx="6" fill="#ad3a35" stroke="#17322b" stroke-opacity=".35"></rect><circle cx="80" cy="44" r="14" fill="none" stroke="#c79f56" stroke-width="2"></circle><path d="M66 44h28M80 30q-10 14 0 28M80 30q10 14 0 28" fill="none" stroke="#c79f56" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M66 72h28M70 79h20" fill="none" stroke="#c79f56" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"><span class="tag crit2">أولوية عالية</span></div><h3>جواز سفر</h3><div class="tags"><span class="tag">أحمر</span><span class="tag">صغير</span></div><p>مكان العثور: منى</p><p>التاريخ: 11 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-116</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M34 40l-8-6" fill="none" stroke="#2d2f30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M126 40l8-6" fill="none" stroke="#2d2f30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="56" cy="54" r="21" fill="#fff" fill-opacity=".7" stroke="#2d2f30" stroke-width="4"></circle><circle cx="104" cy="54" r="21" fill="#fff" fill-opacity=".7" stroke="#2d2f30" stroke-width="4"></circle><path d="M76 50q4-5 8 0" fill="none" stroke="#2d2f30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"></div><h3>نظارة</h3><div class="tags"><span class="tag">أسود</span><span class="tag">صغير</span></div><p>مكان العثور: منى</p><p>التاريخ: 12 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-117</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="48" y="24" width="64" height="58" rx="9" fill="#fbfaf6" stroke="#17322b" stroke-opacity=".35"></rect><rect x="70" y="20" width="12" height="5" rx="1" fill="#9ba4a7"></rect><circle cx="60" cy="70" r="2.6" fill="#5fae87"></circle><circle cx="69" cy="70" r="2.6" fill="#5fae87"></circle><circle cx="78" cy="70" r="2.6" fill="#5fae87"></circle><path d="M84 34l-12 18h9l-4 14 14-19h-9z" fill="#c79f56"></path></svg><div class="b"><div class="tags"></div><h3>شاحن متنقل</h3><div class="tags"><span class="tag">أبيض</span><span class="tag">صغير</span></div><p>مكان العثور: محطات النقل</p><p>التاريخ: 13 ذو الحجة</p><p>الاستلام: مركز مفقودات محطات النقل</p><p>رقم الغرض: <bdi>M-118</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><ellipse cx="52" cy="54" rx="20" ry="40" fill="#704628" stroke="#17322b" stroke-opacity=".35"></ellipse><path d="M32 50q20-28 40 0l-2 12q-18-22-36 0z" fill="#c79f56"></path><ellipse cx="108" cy="54" rx="20" ry="40" fill="#704628" stroke="#17322b" stroke-opacity=".35"></ellipse><path d="M88 50q20-28 40 0l-2 12q-18-22-36 0z" fill="#c79f56"></path></svg><div class="b"><div class="tags"></div><h3>نعال</h3><div class="tags"><span class="tag">بني</span><span class="tag">متوسط</span></div><p>مكان العثور: المسجد الحرام</p><p>التاريخ: 10 ذو الحجة</p><p>الاستلام: مركز مفقودات المسجد الحرام</p><p>رقم الغرض: <bdi>M-119</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M66 78q-14-20-4-42 12-20 30-8 12 12 2 26" fill="none" stroke="#7b8387" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"></path><path d="M66 80q10 10 24 4" fill="none" stroke="#cfd6d6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="94" cy="82" r="8" fill="#e3cfae" stroke="#17322b" stroke-opacity=".35"></circle></svg><div class="b"><div class="tags"><span class="tag crit2">أولوية عالية</span></div><h3>سماعة طبية</h3><div class="tags"><span class="tag">رمادي</span><span class="tag">صغير</span></div><p>مكان العثور: مزدلفة</p><p>التاريخ: 10 ذو الحجة</p><p>الاستلام: مركز مفقودات مزدلفة</p><p>رقم الغرض: <bdi>M-120</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M68 26q0-12 12-12t12 12" fill="none" stroke="#34659a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path><rect x="48" y="22" width="64" height="72" rx="20" fill="#34659a" stroke="#17322b" stroke-opacity=".35"></rect><rect x="56" y="56" width="48" height="32" rx="9" fill="#fff" fill-opacity=".16" stroke="#c79f56"></rect><path d="M58 42h44" fill="none" stroke="#c79f56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><rect x="42" y="54" width="8" height="30" rx="4" fill="#34659a" stroke="#17322b" stroke-opacity=".35"></rect><rect x="110" y="54" width="8" height="30" rx="4" fill="#34659a" stroke="#17322b" stroke-opacity=".35"></rect></svg><div class="b"><div class="tags"></div><h3>حقيبة ظهر</h3><div class="tags"><span class="tag">أزرق</span><span class="tag">متوسط</span></div><p>مكان العثور: الجمرات</p><p>التاريخ: 12 ذو الحجة</p><p>الاستلام: مركز مفقودات الجمرات</p><p>رقم الغرض: <bdi>M-121</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><circle cx="80" cy="62" r="27" fill="none" stroke="#9ba4a7" stroke-width="9"></circle><rect x="68" y="20" width="24" height="18" rx="6" fill="#24413a" stroke="#9ba4a7" stroke-width="3"></rect></svg><div class="b"><div class="tags"></div><h3>خاتم</h3><div class="tags"><span class="tag">فضي</span><span class="tag">صغير</span></div><p>مكان العثور: المسجد الحرام</p><p>التاريخ: 11 ذو الحجة</p><p>الاستلام: مركز مفقودات المسجد الحرام</p><p>رقم الغرض: <bdi>M-122</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="54" y="12" width="52" height="80" rx="16" fill="#fbfaf6" stroke="#17322b" stroke-opacity=".35"></rect><rect x="62" y="22" width="36" height="26" rx="4" fill="#b9cbbd"></rect><path d="M70 40v-9M77 40v-9M84 40v-9h6v9z" fill="none" stroke="#17322b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="80" cy="64" r="8" fill="#34659a"></circle><rect x="74" y="90" width="12" height="12" rx="2" fill="#e6d5b4" stroke="#17322b" stroke-opacity=".35"></rect></svg><div class="b"><div class="tags"><span class="tag crit2">أولوية عالية</span></div><h3>جهاز قياس السكر</h3><div class="tags"><span class="tag">أبيض</span><span class="tag">صغير</span></div><p>مكان العثور: منى</p><p>التاريخ: 10 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-123</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="66" y="6" width="28" height="30" rx="5" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><rect x="66" y="70" width="28" height="30" rx="5" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><circle cx="80" cy="53" r="25" fill="#fff" stroke="#c79f56" stroke-width="4"></circle><path d="M80 53V38M80 53l11 6" fill="none" stroke="#17322b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"></div><h3>ساعة يد</h3><div class="tags"><span class="tag">أسود</span><span class="tag">صغير</span></div><p>مكان العثور: منى</p><p>التاريخ: 11 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-124</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="58" y="10" width="44" height="86" rx="9" fill="#34659a" stroke="#17322b" stroke-opacity=".35"></rect><rect x="63" y="16" width="14" height="24" rx="6" fill="#17322b" fill-opacity=".5"></rect><circle cx="70" cy="22" r="3.5" fill="#fff" fill-opacity=".8"></circle><circle cx="70" cy="33" r="3.5" fill="#fff" fill-opacity=".8"></circle></svg><div class="b"><div class="tags"></div><h3>جوال</h3><div class="tags"><span class="tag">أزرق</span><span class="tag">صغير</span></div><p>مكان العثور: عرفات</p><p>التاريخ: 9 ذو الحجة</p><p>الاستلام: مركز مفقودات عرفات</p><p>رقم الغرض: <bdi>M-125</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M28 54q8-40 52-40t52 40q-13-9-26 0-13-9-26 0-13-9-26 0-13-9-26 0z" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></path><path d="M80 14V8M80 52v36q0 9 9 9t9-9" fill="none" stroke="#6b5230" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"></div><h3>مظلة</h3><div class="tags"><span class="tag">أخضر</span><span class="tag">متوسط</span></div><p>مكان العثور: الجمرات</p><p>التاريخ: 12 ذو الحجة</p><p>الاستلام: مركز مفقودات الجمرات</p><p>رقم الغرض: <bdi>M-126</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M60 98L92 30q7-18-8-20-11 0-14 12" fill="none" stroke="#704628" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"></div><h3>عصا مشي</h3><div class="tags"><span class="tag">بني</span><span class="tag">كبير</span></div><p>مكان العثور: محطات النقل</p><p>التاريخ: 13 ذو الحجة</p><p>الاستلام: مركز مفقودات محطات النقل</p><p>رقم الغرض: <bdi>M-127</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="38" y="30" width="84" height="58" rx="11" fill="#fbfaf6" stroke="#17322b" stroke-opacity=".35"></rect><path d="M44 40h72" fill="none" stroke="#c79f56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M75 50h10v9h9v10h-9v9H75v-9h-9V59h9z" fill="#ad3a35"></path></svg><div class="b"><div class="tags"><span class="tag crit2">أولوية عالية</span></div><h3>حقيبة أدوية</h3><div class="tags"><span class="tag">أبيض</span><span class="tag">متوسط</span></div><p>مكان العثور: مقر السكن</p><p>التاريخ: 8 ذو الحجة</p><p>الاستلام: مركز مفقودات مقر السكن</p><p>رقم الغرض: <bdi>M-128</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><circle cx="80.02707510816494" cy="70.9999908050232" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="70.44734932837017" cy="69.83186222671054" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="61.64147715703467" cy="66.40909378406721" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="54.32281619401894" cy="61.0089615757709" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="49.084246090218144" cy="54.068926568331975" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="46.35013977806171" cy="46.15119618646977" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="46.341985314456934" cy="37.897180279390724" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="49.0604432868473" cy="29.975530953566526" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="54.285293299481616" cy="23.027975529137127" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="61.593273875004314" cy="17.61733065458867" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="70.3923705733067" cy="14.181908920236651" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="79.96977467090166" cy="13.000011459148048" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="89.54962730145292" cy="14.167382965286045" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="98.35587124466694" cy="17.589455482227784" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="105.67511878370114" cy="22.98900928775423" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="110.91444274954368" cy="29.928630271362398" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="113.64940913992379" cy="37.846144548116456" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="113.65846022359352" cy="46.10015977533497" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="110.94086277853951" cy="54.02202390162129" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="105.71676748979003" cy="60.969992205998906" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="98.40937469504192" cy="66.38121459286334" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="89.61065121869076" cy="69.81733168802674" r="4.6" fill="#2c6b53" stroke="#17322b" stroke-opacity=".35"></circle><rect x="76" y="74" width="8" height="10" rx="3" fill="#c79f56"></rect><path d="M76 85l-4 16M80 85v17M84 85l4 16" fill="none" stroke="#2c6b53" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="b"><div class="tags"></div><h3>مسبحة</h3><div class="tags"><span class="tag">أخضر</span><span class="tag">صغير</span></div><p>مكان العثور: مزدلفة</p><p>التاريخ: 10 ذو الحجة</p><p>الاستلام: مركز مفقودات مزدلفة</p><p>رقم الغرض: <bdi>M-129</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M58 46q0-30 22-30t22 30" fill="none" stroke="#704628" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M42 44h76l7 46H35z" fill="#704628" stroke="#17322b" stroke-opacity=".35"></path><rect x="72" y="50" width="16" height="10" rx="3" fill="#c79f56"></rect></svg><div class="b"><div class="tags"></div><h3>حقيبة يد</h3><div class="tags"><span class="tag">بني</span><span class="tag">صغير</span></div><p>مكان العثور: منى</p><p>التاريخ: 12 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-130</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="68" y="8" width="24" height="14" rx="4" fill="#17322b"></rect><rect x="62" y="24" width="36" height="74" rx="10" fill="#34659a" stroke="#17322b" stroke-opacity=".35"></rect><rect x="62" y="30" width="36" height="4" rx="0" fill="#c79f56"></rect><rect x="68" y="42" width="5" height="44" rx="2.5" fill="#fff" fill-opacity=".35"></rect></svg><div class="b"><div class="tags"></div><h3>قارورة ماء</h3><div class="tags"><span class="tag">أزرق</span><span class="tag">متوسط</span></div><p>مكان العثور: منى</p><p>التاريخ: 11 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-131</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><circle cx="80" cy="62" r="27" fill="none" stroke="#c1923a" stroke-width="9"></circle></svg><div class="b"><div class="tags"></div><h3>خاتم</h3><div class="tags"><span class="tag">ذهبي</span><span class="tag">صغير</span></div><p>مكان العثور: الجمرات</p><p>التاريخ: 12 ذو الحجة</p><p>الاستلام: مركز مفقودات الجمرات</p><p>رقم الغرض: <bdi>M-132</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><ellipse cx="52" cy="54" rx="20" ry="40" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></ellipse><path d="M32 50q20-28 40 0l-2 12q-18-22-36 0z" fill="#c79f56"></path><ellipse cx="108" cy="54" rx="20" ry="40" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></ellipse><path d="M88 50q20-28 40 0l-2 12q-18-22-36 0z" fill="#c79f56"></path></svg><div class="b"><div class="tags"></div><h3>نعال</h3><div class="tags"><span class="tag">أسود</span><span class="tag">متوسط</span></div><p>مكان العثور: منى</p><p>التاريخ: 12 ذو الحجة</p><p>الاستلام: مركز مفقودات منى</p><p>رقم الغرض: <bdi>M-133</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><circle cx="80" cy="28" r="16" fill="none" stroke="#c79f56" stroke-width="4"></circle><g transform="rotate(-24 80 40)"><circle cx="80" cy="52" r="11" fill="#c1923a" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="80" cy="49" r="3.5" fill="#f1e7d7"></circle><rect x="76.5" y="60" width="7" height="34" rx="2" fill="#c1923a" stroke="#17322b" stroke-opacity=".35"></rect><rect x="83" y="80" width="6" height="4" rx="1" fill="#c1923a"></rect><rect x="83" y="87" width="6" height="4" rx="1" fill="#c1923a"></rect></g><g transform="rotate(14 80 40)"><circle cx="80" cy="52" r="11" fill="#c1923a" stroke="#17322b" stroke-opacity=".35"></circle><circle cx="80" cy="49" r="3.5" fill="#f1e7d7"></circle><rect x="76.5" y="60" width="7" height="34" rx="2" fill="#c1923a" stroke="#17322b" stroke-opacity=".35"></rect><rect x="83" y="80" width="6" height="4" rx="1" fill="#c1923a"></rect><rect x="83" y="87" width="6" height="4" rx="1" fill="#c1923a"></rect></g></svg><div class="b"><div class="tags"></div><h3>مفاتيح</h3><div class="tags"><span class="tag">ذهبي</span><span class="tag">صغير</span></div><p>مكان العثور: محطات النقل</p><p>التاريخ: 13 ذو الحجة</p><p>الاستلام: مركز مفقودات محطات النقل</p><p>رقم الغرض: <bdi>M-134</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><rect x="48" y="24" width="64" height="58" rx="9" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><rect x="70" y="20" width="12" height="5" rx="1" fill="#9ba4a7"></rect><circle cx="60" cy="70" r="2.6" fill="#5fae87"></circle><circle cx="69" cy="70" r="2.6" fill="#5fae87"></circle><circle cx="78" cy="70" r="2.6" fill="#5fae87"></circle><path d="M84 34l-12 18h9l-4 14 14-19h-9z" fill="#c79f56"></path></svg><div class="b"><div class="tags"></div><h3>شاحن متنقل</h3><div class="tags"><span class="tag">أسود</span><span class="tag">متوسط</span></div><p>مكان العثور: مزدلفة</p><p>التاريخ: 10 ذو الحجة</p><p>الاستلام: مركز مفقودات مزدلفة</p><p>رقم الغرض: <bdi>M-135</bdi></p></div></article><article class="card"><svg viewBox="0 0 160 108" role="img" aria-hidden="true"><path d="M68 26q0-12 12-12t12 12" fill="none" stroke="#2d2f30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path><rect x="48" y="22" width="64" height="72" rx="20" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><rect x="56" y="56" width="48" height="32" rx="9" fill="#fff" fill-opacity=".16" stroke="#c79f56"></rect><path d="M58 42h44" fill="none" stroke="#c79f56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><rect x="42" y="54" width="8" height="30" rx="4" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect><rect x="110" y="54" width="8" height="30" rx="4" fill="#2d2f30" stroke="#17322b" stroke-opacity=".35"></rect></svg><div class="b"><div class="tags"></div><h3>حقيبة ظهر</h3><div class="tags"><span class="tag">أسود</span><span class="tag">متوسط</span></div><p>مكان العثور: المسجد الحرام</p><p>التاريخ: 11 ذو الحجة</p><p>الاستلام: مركز مفقودات المسجد الحرام</p><p>رقم الغرض: <bdi>M-136</bdi></p></div></article></div>
+</main>
+<footer><div class="wrap"><p data-t="f1">نموذج أولي للعرض. كل الأغراض والمراكز والتواريخ بيانات تجريبية، والنموذج غير تابع لأي جهة رسمية.</p><p data-t="f2">العلامات المميزة لا تُعرض للعامة. يسأل عنها موظف المركز للتحقق من الملكية قبل التسليم. يتم البحث داخل جهازك، ولا يُرسل وصفك أو صورتك إلى أي جهة.</p></div></footer>
+
+
+
+
+
+<script>
+{
+const T={
+ar:{brand:'مفقودات الحج',title:'صف ما فقدته بلغتك',sub:'اكتب ما تتذكره ولو كان الوصف غير دقيق، أو ارفع صورة قديمة للغرض.',ph:'مثال: شيء أسود صغير أضع فيه النقود',go:'البحث عن المفقودات',busy:'جارٍ البحث…',photo:'البحث باستخدام صورة',picOk:'الصورة جاهزة للبحث',remove:'إزالة الصورة',try:'جرّب:',where:'ما الأماكن التي زرتها؟',critical:'اختصارات الأغراض الحرجة',all:'المفقودات المسجلة',allSub:n=>`${n} غرضًا تجريبيًا`,found:'الأقرب إلى وصفك',none:'لم نجد غرضًا مطابقًا',noneSub:'أضف اللون أو الحجم أو نوع الغرض، أو وسّع نطاق المواقع.',showAll:'عرض كل المفقودات',strong:'تطابق قوي',possible:'تطابق محتمل',weak:'تشابه جزئي',crit:'أولوية عالية',at:'مكان العثور',on:'التاريخ',pick:'الاستلام',center:p=>`مركز مفقودات ${p}`,month:'ذو الحجة',num:'رقم الغرض',empty:'اكتب وصفًا أو اختر صورة أولًا.',ploc:'طابقنا لون الغرض في صورتك. اختر نوعه لتضييق النتائج:',badimg:'تعذّرت قراءة الصورة. جرّب صورة JPG أو PNG أخرى.',
+f1:'نموذج أولي للعرض. كل الأغراض والمراكز والتواريخ بيانات تجريبية، والنموذج غير تابع لأي جهة رسمية.',f2:'العلامات المميزة لا تُعرض للعامة. يسأل عنها موظف المركز للتحقق من الملكية قبل التسليم. يتم البحث داخل جهازك، ولا يُرسل وصفك أو صورتك إلى أي جهة.'},
+en:{brand:'Hajj Lost & Found',title:'Describe what you lost in your language',sub:'Write what you remember, even if it is vague, or upload an old photo of the item.',ph:'Example: a small black thing I keep money in',go:'Search lost items',busy:'Searching…',photo:'Search with a photo',picOk:'Photo ready to search',remove:'Remove photo',try:'Try:',where:'Which places did you visit?',critical:'Critical item shortcuts',all:'Registered items',allSub:n=>`${n} sample items`,found:'Closest to your description',none:'No matching item found',noneSub:'Add the colour, size or type of item, or widen the locations.',showAll:'Show all items',strong:'Strong match',possible:'Possible match',weak:'Partly similar',crit:'High priority',at:'Found at',on:'Date',pick:'Pick up',center:p=>`${p} lost property centre`,month:'Dhu al-Hijjah',num:'Item no.',empty:'Write a description or choose a photo first.',ploc:'We matched the colour in your photo. Choose the type of item to narrow it down:',badimg:'That photo could not be read. Try another JPG or PNG.',
+f1:'A prototype for demonstration. All items, centres and dates are sample data, and it is not affiliated with any official body.',f2:'Distinguishing marks are not shown publicly. Centre staff ask about them to verify ownership before handover. The search runs on your device. Your description and photo are not sent anywhere.'},
+ur:{brand:'حج گمشدہ اشیاء',title:'اپنی زبان میں گمشدہ چیز بیان کریں',sub:'جو یاد ہو لکھیں، چاہے تفصیل ادھوری ہو، یا چیز کی پرانی تصویر اپ لوڈ کریں۔',ph:'مثال: چھوٹی کالی چیز جس میں پیسے رکھتا ہوں',go:'گمشدہ چیز تلاش کریں',busy:'تلاش جاری ہے…',photo:'تصویر سے تلاش کریں',picOk:'تصویر تلاش کے لیے تیار ہے',remove:'تصویر ہٹائیں',try:'آزمائیں:',where:'آپ کن مقامات پر گئے؟',critical:'اہم اشیاء',all:'درج شدہ اشیاء',allSub:n=>`${n} نمونہ اشیاء`,found:'آپ کی تفصیل سے قریب ترین',none:'کوئی مماثل چیز نہیں ملی',noneSub:'رنگ، سائز یا قسم شامل کریں، یا مزید مقامات منتخب کریں۔',showAll:'تمام اشیاء دکھائیں',strong:'قوی مماثلت',possible:'ممکنہ مماثلت',weak:'جزوی مشابہت',crit:'اعلیٰ ترجیح',at:'ملنے کی جگہ',on:'تاریخ',pick:'وصولی',center:p=>`مرکز گمشدہ اشیاء، ${p}`,month:'ذوالحجہ',num:'نمبر',empty:'پہلے تفصیل لکھیں یا تصویر منتخب کریں۔',ploc:'ہم نے آپ کی تصویر کا رنگ ملایا ہے۔ نتائج محدود کرنے کے لیے قسم منتخب کریں:',badimg:'تصویر پڑھی نہیں جا سکی۔ دوسری JPG یا PNG آزمائیں۔',
+f1:'یہ نمائشی نمونہ ہے۔ تمام اشیاء، مراکز اور تاریخیں فرضی ہیں، اور یہ کسی سرکاری ادارے سے منسلک نہیں۔',f2:'امتیازی نشانیاں عوام کو نہیں دکھائی جاتیں۔ عملہ حوالگی سے پہلے ملکیت کی تصدیق کے لیے ان کے بارے میں پوچھتا ہے۔ تلاش آپ کے آلے پر ہوتی ہے۔ آپ کی تفصیل یا تصویر کہیں نہیں بھیجی جاتی۔'},
+id:{brand:'Barang Hilang Haji',title:'Jelaskan barang Anda yang hilang',sub:'Tulis yang Anda ingat dalam bahasa Anda, walau kurang jelas, atau unggah foto lama barang itu.',ph:'Contoh: benda hitam kecil tempat uang',go:'Cari barang hilang',busy:'Mencari…',photo:'Cari dengan foto',picOk:'Foto siap dicari',remove:'Hapus foto',try:'Coba:',where:'Tempat mana yang Anda kunjungi?',critical:'Pintasan barang penting',all:'Barang terdaftar',allSub:n=>`${n} barang contoh`,found:'Paling mirip dengan deskripsi Anda',none:'Tidak ada barang yang cocok',noneSub:'Tambahkan warna, ukuran atau jenis barang, atau perluas lokasi.',showAll:'Tampilkan semua barang',strong:'Sangat cocok',possible:'Mungkin cocok',weak:'Agak mirip',crit:'Prioritas tinggi',at:'Ditemukan di',on:'Tanggal',pick:'Ambil di',center:p=>`Pusat barang hilang ${p}`,month:'Zulhijah',num:'No. barang',empty:'Tulis deskripsi atau pilih foto dahulu.',ploc:'Kami mencocokkan warna pada foto Anda. Pilih jenis barang untuk mempersempit:',badimg:'Foto tidak dapat dibaca. Coba JPG atau PNG lain.',
+f1:'Prototipe untuk demonstrasi. Semua barang, pusat dan tanggal adalah data contoh, dan tidak terkait dengan lembaga resmi mana pun.',f2:'Ciri khusus tidak ditampilkan ke umum. Petugas menanyakannya untuk memastikan kepemilikan sebelum penyerahan. Pencarian berjalan di perangkat Anda. Deskripsi dan foto Anda tidak dikirim ke mana pun.'}};
+const L=['ar','en','ur','id'];
+// name in ar,en,ur,id | extra keywords for the simple fallback search
+const TYPES={
+wallet:['محفظة','Wallet','بٹوہ','Dompet','محفظه بوك نقود فلوس money پرس پیسے uang'],
+backpack:['حقيبة ظهر','Backpack','بیگ پیک','Ransel','شنطة حقيبة bag بیگ tas'],
+handbag:['حقيبة يد','Handbag','ہینڈ بیگ','Tas tangan','شنطة حقيبة bag purse بیگ tas'],
+glasses:['نظارة','Glasses','عینک','Kacamata','نظارات spectacles eyeglasses چشمہ'],
+phone:['جوال','Phone','موبائل فون','Ponsel','هاتف موبايل mobile smartphone موبائل hp telepon'],
+medicine:['حقيبة أدوية','Medicine pouch','دوائیوں کا بیگ','Tas obat','دواء ادوية علاج medicines pills medication دوا دوائی دوائیوں obat'],
+inhaler:['بخاخ ربو','Inhaler','انہیلر','Inhaler','بخاخ ربو asthma دمہ asma'],
+glucose:['جهاز قياس السكر','Glucose meter','شوگر میٹر','Alat cek gula darah','سكر سكري sugar diabetes شوگر gula'],
+hearing:['سماعة طبية','Hearing aid','آلہ سماعت','Alat bantu dengar','سمع سماعة hearing سماعت dengar'],
+passport:['جواز سفر','Passport','پاسپورٹ','Paspor','جواز جوازي'],
+keys:['مفاتيح','Keys','چابیاں','Kunci','مفتاح key چابی'],
+watch:['ساعة يد','Watch','گھڑی','Jam tangan','ساعة time وقت jam'],
+beads:['مسبحة','Prayer beads','تسبیح','Tasbih','سبحة misbaha tasbeeh'],
+bottle:['قارورة ماء','Water bottle','پانی کی بوتل','Botol air','مطارة ماء بوتل botol'],
+umbrella:['مظلة','Umbrella','چھتری','Payung','شمسية'],
+earbuds:['سماعات أذن','Earbuds','ایئربڈز','Earbud','سماعات ايربودز airpods headphones earphones'],
+sandals:['نعال','Sandals','چپل','Sandal','حذاء صندل slippers shoes جوتے sepatu'],
+power:['شاحن متنقل','Power bank','پاور بینک','Power bank','شاحن بطارية charger چارجر pengisi'],
+ring:['خاتم','Ring','انگوٹھی','Cincin','دبلة'],
+cane:['عصا مشي','Walking cane','چھڑی','Tongkat jalan','عصا عكاز stick لاٹھی tongkat']};
+const COL={
+black:['أسود','Black','سیاہ','Hitam','#2d2f30','سوداء اسود کالا کالی'],
+brown:['بني','Brown','بھورا','Cokelat','#704628','بنية coklat بھوری'],
+green:['أخضر','Green','سبز','Hijau','#2c6b53','خضراء اخضر'],
+blue:['أزرق','Blue','نیلا','Biru','#34659a','زرقاء ازرق كحلي نیلی'],
+red:['أحمر','Red','سرخ','Merah','#ad3a35','حمراء احمر لال'],
+gold:['ذهبي','Gold','سنہری','Emas','#c1923a','ذهب ذهبية golden سنہرا'],
+silver:['فضي','Silver','چاندی رنگ','Perak','#9ba4a7','فضة فضية'],
+white:['أبيض','White','سفید','Putih','#fbfaf6','بيضاء ابيض'],
+grey:['رمادي','Grey','سرمئی','Abu-abu','#7b8387','رصاصي gray']};
+const SZ={s:['صغير','Small','چھوٹا','Kecil','صغيرة چھوٹی'],m:['متوسط','Medium','درمیانہ','Sedang',''],l:['كبير','Large','بڑا','Besar','كبيرة big بڑی']};
+const PL={haram:['المسجد الحرام','Masjid al-Haram','مسجد الحرام','Masjidil Haram'],mina:['منى','Mina','منیٰ','Mina'],arafat:['عرفات','Arafat','عرفات','Arafah'],muzd:['مزدلفة','Muzdalifah','مزدلفہ','Muzdalifah'],jam:['الجمرات','Jamarat','جمرات','Jamarat'],stn:['محطات النقل','Transport stations','ٹرانسپورٹ اسٹیشن','Stasiun transportasi'],home:['مقر السكن','Accommodation','رہائش گاہ','Pemondokan']};
+const CRIT=['passport','medicine','inhaler','glucose','hearing'];
+const ITEMS=[
+['wallet','black','s','mina',12,'folded leather wallet, bifold, matte'],
+['earbuds','black','s','mina',11,'wireless earbuds in a small oval charging case'],
+['medicine','red','s','arafat',9,'zip pouch with medicine strips and a small pill box'],
+['glasses','gold','s','haram',8,'round thin metal frame, clear prescription lenses'],
+['backpack','black','l','mina',12,'fabric backpack, two zip compartments, side bottle pocket'],
+['passport','green','s','stn',13,'passport booklet with dark green cover'],
+['watch','brown','s','arafat',9,'analog round watch with brown leather strap'],
+['beads','brown','s','haram',10,'wooden prayer beads with tassel'],
+['phone','black','s','jam',11,'smartphone in a plain black silicone case'],
+['bottle','green','m','arafat',9,'metal insulated bottle with loop handle'],
+['wallet','brown','s','haram',10,'long leather wallet with zip, fits cards and banknotes'],
+['keys','silver','s','home',8,'three keys on a metal ring'],
+['umbrella','white','l','arafat',9,'wide sun umbrella with curved handle'],
+['inhaler','blue','s','muzd',10,'blue plastic asthma inhaler with cap'],
+['handbag','black','m','haram',12,'women\'s shoulder bag, faux leather, metal clasp'],
+['passport','red','s','mina',11,'passport booklet with burgundy cover'],
+['glasses','black','s','mina',12,'rectangular thick plastic frame, reading glasses'],
+['power','white','s','stn',13,'slim power bank with short cable'],
+['sandals','brown','m','haram',10,'men\'s leather sandals, open toe'],
+['hearing','grey','s','muzd',10,'small behind-the-ear hearing aid, one piece'],
+['backpack','blue','m','jam',12,'light drawstring-style backpack, navy blue'],
+['ring','silver','s','haram',11,'men\'s silver ring with a dark stone'],
+['glucose','white','s','mina',10,'blood sugar meter with test strips in a soft case'],
+['watch','black','s','mina',11,'digital sports watch, rubber strap'],
+['phone','blue','s','arafat',9,'smartphone with blue back, no case'],
+['umbrella','green','m','jam',12,'foldable compact umbrella, dark green'],
+['cane','brown','l','stn',13,'wooden walking cane with curved handle'],
+['medicine','white','m','home',8,'transparent bag with syrup bottle and pill boxes'],
+['beads','green','s','muzd',10,'glass prayer beads, green, 33 beads'],
+['handbag','brown','s','mina',12,'small crossbody waist bag for documents and money'],
+['bottle','blue','m','mina',11,'transparent blue plastic bottle with sport cap'],
+['ring','gold','s','jam',12,'plain gold band'],
+['sandals','black','m','mina',12,'rubber slippers with a wide strap'],
+['keys','gold','s','stn',13,'single brass key with a dark leather tag'],
+['power','black','m','muzd',10,'thick black power bank with two USB ports'],
+['backpack','black','m','haram',11,'slim black laptop-style backpack, single zip']
+].map((a,i)=>({id:'M-'+(101+i),type:a[0],color:a[1],size:a[2],place:a[3],day:a[4],desc:a[5]}));
+
+const G='#c79f56',D='#17322b',W='#fff';
+const r=(x,y,w,h,q,f,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}" ${e}/>`;
+const ln=(d,s,w,e='')=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${e}/>`;
+const cl=(x,y,q,f,e='')=>`<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${e}/>`;
+const S='stroke="#17322b" stroke-opacity=".35"';
+const DRAW={
+wallet:c=>r(42,32,76,52,7,c,S)+ln('M47 38h66M47 78h66',G,1.2,'stroke-dasharray="3 3"')+r(94,50,30,16,8,c,'stroke="#c79f56"')+cl(103,58,3,G),
+backpack:c=>ln('M68 26q0-12 12-12t12 12',c,5)+r(48,22,64,72,20,c,S)+r(56,56,48,32,9,W,'fill-opacity=".16" stroke="#c79f56"')+ln('M58 42h44',G,2)+r(42,54,8,30,4,c,S)+r(110,54,8,30,4,c,S),
+handbag:c=>ln('M58 46q0-30 22-30t22 30',c,5)+`<path d="M42 44h76l7 46H35z" fill="${c}" ${S}/>`+r(72,50,16,10,3,G),
+glasses:c=>['M34 40l-8-6','M126 40l8-6'].map(d=>ln(d,c,4)).join('')+cl(56,54,21,W,`fill-opacity=".7" stroke="${c}" stroke-width="4"`)+cl(104,54,21,W,`fill-opacity=".7" stroke="${c}" stroke-width="4"`)+ln('M76 50q4-5 8 0',c,4),
+phone:c=>r(58,10,44,86,9,c,S)+r(63,16,14,24,6,D,'fill-opacity=".5"')+cl(70,22,3.5,W,'fill-opacity=".8"')+cl(70,33,3.5,W,'fill-opacity=".8"'),
+medicine:c=>r(38,30,84,58,11,c,S)+ln('M44 40h72',G,2)+`<path d="M75 50h10v9h9v10h-9v9H75v-9h-9V59h9z" fill="${c==='#fbfaf6'?'#ad3a35':W}"/>`,
+inhaler:c=>`<path d="M62 34h30v36h22v20H70q-8 0-8-8z" fill="${c}" ${S}/>`+r(67,14,20,22,4,'#c9d2d4',S),
+glucose:c=>r(54,12,52,80,16,c,S)+r(62,22,36,26,4,'#b9cbbd')+ln('M70 40v-9M77 40v-9M84 40v-9h6v9z',D,2)+cl(80,64,8,'#34659a')+r(74,90,12,12,2,'#e6d5b4',S),
+hearing:c=>ln('M66 78q-14-20-4-42 12-20 30-8 12 12 2 26',c,13)+ln('M66 80q10 10 24 4',"#cfd6d6",4)+cl(94,82,8,'#e3cfae',S),
+passport:c=>r(52,12,56,80,6,c,S)+cl(80,44,14,'none',`stroke="${G}" stroke-width="2"`)+ln('M66 44h28M80 30q-10 14 0 28M80 30q10 14 0 28',G,1.5)+ln('M66 72h28M70 79h20',G,2.5),
+keys:c=>cl(80,28,16,'none',`stroke="${G}" stroke-width="4"`)+[-24,14].map(a=>`<g transform="rotate(${a} 80 40)">${cl(80,52,11,c,S)}${cl(80,49,3.5,'#f1e7d7')}${r(76.5,60,7,34,2,c,S)}${r(83,80,6,4,1,c)}${r(83,87,6,4,1,c)}</g>`).join(''),
+watch:c=>r(66,6,28,30,5,c,S)+r(66,70,28,30,5,c,S)+cl(80,53,25,W,`stroke="${G}" stroke-width="4"`)+ln('M80 53V38M80 53l11 6',D,3),
+beads:c=>Array.from({length:22},(_,i)=>{const a=i/22*6.283+1.57;return cl(80+34*Math.cos(a),42+29*Math.sin(a),4.6,c,S)}).join('')+r(76,74,8,10,3,G)+ln('M76 85l-4 16M80 85v17M84 85l4 16',c,2.5),
+bottle:c=>r(68,8,24,14,4,D)+r(62,24,36,74,10,c,S)+r(62,30,36,4,0,G)+r(68,42,5,44,2.5,W,'fill-opacity=".35"'),
+umbrella:c=>`<path d="M28 54q8-40 52-40t52 40q-13-9-26 0-13-9-26 0-13-9-26 0-13-9-26 0z" fill="${c}" ${S}/>`+ln('M80 14V8M80 52v36q0 9 9 9t9-9',"#6b5230",4),
+earbuds:c=>r(46,44,68,46,22,c,S)+ln('M48 62h64',G,1.5)+[64,96].map(x=>cl(x,26,9,c,S)+r(x-3,28,6,18,3,c,S)).join(''),
+sandals:c=>[52,108].map(x=>`<ellipse cx="${x}" cy="54" rx="20" ry="40" fill="${c}" ${S}/>`+`<path d="M${x-20} 50q20-28 40 0l-2 12q-18-22-36 0z" fill="${G}"/>`).join(''),
+power:c=>r(48,24,64,58,9,c,S)+r(70,20,12,5,1,'#9ba4a7')+[60,69,78].map(x=>cl(x,70,2.6,'#5fae87')).join('')+`<path d="M84 34l-12 18h9l-4 14 14-19h-9z" fill="${G}"/>`,
+ring:c=>cl(80,62,27,'none',`stroke="${c}" stroke-width="9"`)+(c===COL.silver[4]?r(68,20,24,18,6,'#24413a',`stroke="${c}" stroke-width="3"`):''),
+cane:c=>ln('M60 98L92 30q7-18-8-20-11 0-14 12',c,7)};
+const draw=i=>`<svg viewBox="0 0 160 108" role="img" aria-hidden="true">${DRAW[i.type](COL[i.color][4])}</svg>`;
+
+const EX=[['ar','شيء أسود صغير أضع فيه النقود'],['en','round thing that tells time, brown strap'],['ur','دوائیوں والا چھوٹا سرخ بیگ'],['id','kacamata bulat warna emas']];
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+let st={lang:'ar',places:[],crit:null,kind:null,pcol:null,hits:null,sum:'',note:'',q:''},photo=null,url='',ctl=null;
+const t=()=>T[st.lang],li=()=>L.indexOf(st.lang);
+
+const norm=s=>s.toLowerCase().replace(/[\u064b-\u0652]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').split(/[^\p{L}\p{N}]+/u).filter(Boolean).flatMap(w=>[w,w.replace(/^(وال|بال|ال|و|ب)(?=.{3})/,'')]);
+// words people use for what an item does, for the search
+const USE={
+wallet:'نقود فلوس فلوسي دراهم ريالات مصاري بطاقات بطاقة صراف cash cards billfold banknotes پیسے پیسوں کارڈ uang kartu duit',
+backpack:'ظهر ظهري شنط لابتوب ملابس bags rucksack knapsack laptop clothes کپڑے لیپ punggung gendong baju tas',
+handbag:'كتف نسائية شنط bags purse shoulder women خواتین کندھے selempang wanita',
+glasses:'اقرا القراءة اشوف عدسات نظر النظر نظارتي read reading lenses eyes sight see پڑھنے نظر آنکھوں baca membaca mata lensa',
+phone:'اتصل اتصال ايفون سامسونج جوالي تلفون call calls iphone samsung cellphone فون کال handphone hape menelepon',
+medicine:'حبوب ادويتي دوائي علاجي tablets medicines drugs syrup گولیاں شربت pil tablet sirup',
+inhaler:'تنفس التنفس ربو نفس breathing breathe puffer سانس دمے napas sesak hirup',
+glucose:'السكري الدم تحليل قياس blood diabetic test خون ٹیسٹ darah diabetes kencing',
+hearing:'السمع اسمع اذني hear deaf ear سننے کان mendengar telinga tuli',
+passport:'جوازي وثيقة document documents دستاویز سفری dokumen',
+keys:'مفتاحي افتح الباب باب lock door unlock تالا دروازہ دروازے pintu gembok',
+watch:'الوقت وقت معصم clock wrist وقت کلائی waktu pergelangan arloji',
+beads:'تسبيح اسبح ذكر خرز سبحتي rosary dhikr bead tasbih misbaha دانے ذکر dzikir zikir manik',
+bottle:'اشرب مويه موية مطاره زمزم drink flask thermos پینے پانی minum termos air',
+umbrella:'الشمس شمس المطر مطر ظل sun rain shade parasol دھوپ بارش hujan matahari panas',
+earbuds:'اغاني موسيقى بلوتوث اذن اسمع القران airpod earphone bluetooth listen music کان ہیڈفون earphone musik telinga headset',
+sandals:'جزمة شبشب حذائي نعالي رجل قدم shoe slipper feet footwear flip جوتا پاؤں kaki alas',
+power:'اشحن شحن الشحن باور بنك charge charging battery بیٹری baterai mengisi cas',
+ring:'اصبع دبلتي فص finger band jewelry انگلی jari perhiasan',
+cane:'امشي اتوكا عكازي اتكئ walk crutch سہارا لاٹھی چلنے berjalan penyangga'};
+const STOP=new Set(norm('يد tangan alat jalan کی کا کے آلہ رنگ سفر bank مشي cek طبية bantu pouch'));
+const hits=(q,words)=>{const w=[...new Set(norm(words))].filter(x=>x.length>1&&!STOP.has(x));return q.filter(x=>w.some(y=>x===y||(y.length>3&&x.startsWith(y)))).length};
+function simple(text,pool){
+  const q=[...new Set(norm(text))],col=i=>hits(q,[...COL[i.color].slice(0,4),COL[i.color][5]].join(' '))>0;
+  let a=pool.map(i=>{const n=Math.min(2,hits(q,TYPES[i.type].join(' ')))*5,u=Math.min(2,hits(q,USE[i.type]))*4;
+    return{id:i.id,k:n+u,c:col(i),z:hits(q,SZ[i.size].join(' '))>0}});
+  const top=Math.max(0,...a.map(x=>x.k));
+  a=a.filter(x=>top?x.k>=top*.4:x.c);
+  return a.map(x=>({id:x.id,why:'',s:x.k*2+x.c*5+x.z,level:top&&x.k===top&&x.c?'strong':x.k?'possible':'weak'})).sort((x,y)=>y.s-x.s).slice(0,6);
+}
+// main colour of the photographed object: pixels that differ from the photo's border
+async function colourOf(file){
+  const b=await createImageBitmap(file),n=64,c=document.createElement('canvas');c.width=c.height=n;
+  const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,n,n);x.drawImage(b,0,0,n,n);
+  const d=x.getImageData(0,0,n,n).data,px=(i,j)=>{const k=(j*n+i)*4;return[d[k],d[k+1],d[k+2]]},e=[];
+  for(let i=0;i<n;i++)e.push(px(i,0),px(i,n-1),px(0,i),px(n-1,i));
+  const bg=[0,1,2].map(k=>e.map(p=>p[k]).sort((a,b)=>a-b)[e.length>>1]),v={};let all=0;
+  const far=p=>Math.hypot(p[0]-bg[0],p[1]-bg[1],p[2]-bg[2])>55;
+  for(const strict of[1,0]){
+    for(let j=8;j<n-8;j++)for(let i=8;i<n-8;i++){const p=px(i,j);if(strict&&!far(p))continue;const k=nameOf(p);v[k]=(v[k]||0)+1;all++}
+    if(all>90)break;
+  }
+  return Object.entries(v).sort((a,b)=>b[1]-a[1])[0][0];
+}
+function nameOf([r,g,b]){
+  const M=Math.max(r,g,b),m=Math.min(r,g,b),l=M/255,s=M?(M-m)/M:0;
+  if(l<.24)return'black';
+  if(s<.16)return l>.86?'white':l>.62?'silver':l>.3?'grey':'black';
+  let h=M===r?((g-b)/(M-m)+6)%6:M===g?(b-r)/(M-m)+2:(r-g)/(M-m)+4;h*=60;
+  if(h<14||h>=330)return'red';
+  if(h<65)return l<.58?'brown':s<.25?'white':'gold';
+  if(h<175)return'green';
+  return h<275?'blue':'red';
+}
+function byColour(){
+  st.hits=pool().filter(i=>!st.kind||i.type===st.kind).map(i=>({id:i.id,why:'',c:i.color===st.pcol,level:i.color===st.pcol?(st.kind?'strong':'possible'):'weak'})).filter(x=>st.kind||x.c).sort((a,b)=>b.c-a.c);
+  st.sum=COL[st.pcol][li()];
+}
+const pool=()=>ITEMS.filter(i=>!st.places.length||st.places.includes(i.place));
+
+function card(i,h){
+  const n=li(),x=t(),p=PL[i.place][n];
+  return `<article class="card">${draw(i)}<div class="b"><div class="tags">${h?`<span class="tag ${h.level}">${x[h.level]}</span>`:''}${CRIT.includes(i.type)?`<span class="tag crit2">${x.crit}</span>`:''}</div><h3>${TYPES[i.type][n]}</h3><div class="tags"><span class="tag">${COL[i.color][n]}</span><span class="tag">${SZ[i.size][n]}</span></div>${h?.why?`<p class="why" dir="auto">${esc(h.why)}</p>`:''}<p>${x.at}: ${p}</p><p>${x.on}: ${i.day} ${x.month}</p><p>${x.pick}: ${x.center(p)}</p><p>${x.num}: <bdi>${i.id}</bdi></p></div></article>`;
+}
+function paint(){
+  const x=t(),n=li();
+  document.documentElement.lang=st.lang;document.documentElement.dir=n%2?'ltr':'rtl';
+  if(st.lang==='ur')document.documentElement.dir='rtl';
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=x[e.dataset.t]);
+  $('q').placeholder=x.ph;$('q').setAttribute('aria-label',x.title);$('go').textContent=ctl?x.busy:x.go;$('go').disabled=!!ctl;$('lang').value=st.lang;
+  $('places').innerHTML=Object.keys(PL).map(k=>`<button type="button" data-p="${k}" aria-pressed="${st.places.includes(k)}">${PL[k][n]}</button>`).join('');
+  $('crits').innerHTML=CRIT.map(k=>`<button type="button" data-c="${k}" aria-pressed="${st.crit===k}">${TYPES[k][n]}</button>`).join('');
+  let list,hs=st.hits;
+  if(hs)list=hs.map(h=>[ITEMS.find(i=>i.id===h.id),h]).filter(a=>a[0]);
+  else list=pool().filter(i=>!st.crit||i.type===st.crit).map(i=>[i]);
+  $('rt').textContent=hs?(list.length?x.found:x.none):st.crit?TYPES[st.crit][n]:x.all;
+  $('rs').textContent=ctl?x.busy:hs?(list.length?st.sum:x.noneSub):x.allSub(list.length);
+  $('note').hidden=!st.note;$('note').textContent=st.note?x[st.note]:'';
+  $('kinds').hidden=!st.pcol;$('kinds').innerHTML=st.pcol?Object.keys(TYPES).map(k=>`<button type="button" data-k="${k}" aria-pressed="${st.kind===k}">${TYPES[k][n]}</button>`).join(''):'';
+  $('clear').hidden=!hs&&!st.crit;
+  $('grid').innerHTML=list.map(a=>card(...a)).join('');
+  $('res').className='wrap res'+(hs?' ranked':'')+(ctl?' busy':'');
+  $('pic').hidden=!photo;
+}
+async function search(){
+  const q=$('q').value.trim(),img=photo;st.q=q;
+  st.crit=st.kind=st.pcol=null;st.note='';
+  if(!q&&!img){st.note='empty';st.hits=null;paint();$('q').focus();return}
+  const me=ctl=new AbortController();
+  if(q){st.hits=simple(q,pool());st.sum=q}
+  else try{const c=await colourOf(img);if(me!==ctl)return;st.pcol=c;st.note='ploc';byColour()}catch{if(me!==ctl)return;st.hits=null;st.note='badimg'}
+  ctl=null;paint();
+  $('res').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+}
+const stop=()=>{ctl?.abort();ctl=null};
+const setPhoto=f=>{if(url)URL.revokeObjectURL(url);photo=f;url=f?URL.createObjectURL(f):'';if(f)$('thumb').src=url;else $('thumb').removeAttribute('src');$('file').value=''};
+
+$('ex').innerHTML=EX.map((e,i)=>`<button type="button" data-e="${i}" lang="${e[0]}" dir="auto">${e[1]}</button>`).join('');
+$('ex').onclick=e=>{const b=e.target.closest('[data-e]');if(!b)return;setPhoto(null);$('q').value=EX[b.dataset.e][1];search()};
+$('form').onsubmit=e=>{e.preventDefault();search()};
+$('q').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(!ctl)search()}};
+$('q').oninput=()=>{st.q=$('q').value};
+$('lang').onchange=e=>{st.lang=e.target.value;paint()};
+$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;$('q').value='';st.q='';setPhoto(f);search()};
+$('rm').onclick=()=>{stop();setPhoto(null);paint()};
+$('clear').onclick=()=>{stop();st.hits=st.pcol=st.kind=st.crit=null;st.note='';paint()};
+$('places').onclick=e=>{const k=e.target.closest('[data-p]')?.dataset.p;if(!k)return;stop();st.places=st.places.includes(k)?st.places.filter(p=>p!==k):[...st.places,k];st.hits=st.pcol=st.kind=null;st.note='';paint();document.querySelector(`[data-p=${k}]`).focus()};
+$('kinds').onclick=e=>{const k=e.target.closest('[data-k]')?.dataset.k;if(!k)return;st.kind=st.kind===k?null:k;byColour();paint();document.querySelector(`[data-k=${k}]`).focus()};
+$('crits').onclick=e=>{const k=e.target.closest('[data-c]')?.dataset.c;if(!k)return;stop();st.crit=st.crit===k?null:k;st.hits=st.pcol=st.kind=null;st.note='';paint();document.querySelector(`[data-c=${k}]`).focus()};
+paint();
+}
+</script>
+</body>
+</html>
